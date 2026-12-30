@@ -1,4 +1,4 @@
-# 🇲🇹 Malta Retail Credit Risk Monitoring
+# Malta Retail Credit Risk Monitoring
 
 **Who is likely to fall behind, what could it cost, and what should a lender do about it?**
 
